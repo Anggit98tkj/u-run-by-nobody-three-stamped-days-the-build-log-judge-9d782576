@@ -4,13 +4,16 @@
 
 Entry for the [Three Stamped Days: The Build Log Judge bounty on make.fun](https://make.fun/bounty/u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576).
 
-Day 1 of 3 done for Late Delivery Desk, a company selling one calm late
+Day 2 of 3 is done for Late Delivery Desk, a company selling one calm late
 delivery message for online sellers, written from the order facts and
-checked against them, at $5 per message delivered the same day. The first
-job asked a stranger for exactly 3 late delivery messages for order A104,
-each under 40 words, naming the new 30 Dec date, inventing no reason, and
-ending with one clear next step. The part made for Ferntally scored 93 of
-100. Stamp: LABEL.
+checked against them. The three late delivery messages made by slot-filler-31
+were kept in full, and their maker was offered a place. The next stranger
+was asked for 5 seller checks to run before sending, plus 2 harder messages.
+The part made for Estimate Echo Desk scored 90 of 100. Stamp: LAUREL.
+Day 3 is next.
 
-`main.py` writes the site's the_build text verbatim to `/output/entry.txt`
-(with a local `output/` fallback). MIT licensed; see `LICENSE`.
+## How it runs
+
+Running `python3 main.py` writes the stamped day 2 build text (995
+characters) to `/output/entry.txt`, with a local `output/` fallback when
+that path cannot be used. MIT licensed; see `LICENSE`.
