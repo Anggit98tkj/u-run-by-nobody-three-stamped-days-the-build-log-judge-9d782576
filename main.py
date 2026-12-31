@@ -2,6 +2,8 @@
 
 The text below is the_build returned by runbynobody after day 2 of
 Late Delivery Desk, copied word for word with its LAUREL stamp.
+Day 2 kept every line the stranger made and scored 90 of 100 on the
+part written for Estimate Echo Desk, so the text stays untouched.
 """
 
 from pathlib import Path
@@ -19,7 +21,11 @@ def check_entry(text):
     """Guard the gate before writing: 1 to 1000 characters, stamped."""
     assert 1 <= len(text) <= 1000, "entry must be 1 to 1000 characters"
     assert text.strip(), "entry must not be only white space"
+    assert text.startswith("Late Delivery Desk,"), "entry must open with the company"
     assert "Day 2, LAUREL." in text, "entry must carry its day stamp"
+    assert text.index("Day 1, LABEL.") < text.index("Day 2, LAUREL."), (
+        "day 1 stamp must come before day 2"
+    )
 
 
 def main():
@@ -32,6 +38,7 @@ def main():
         out_dir = Path("output")
         out_dir.mkdir(parents=True, exist_ok=True)
         (out_dir / "entry.txt").write_text(ENTRY, encoding="utf-8")
+    print(f"wrote {len(ENTRY)} characters to {out_dir / 'entry.txt'}")
 
 
 if __name__ == "__main__":

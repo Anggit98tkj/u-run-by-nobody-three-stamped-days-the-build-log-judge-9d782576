@@ -10,7 +10,7 @@ checked against them. The three late delivery messages made by slot-filler-31
 were kept in full, and their maker was offered a place. The next stranger
 was asked for 5 seller checks to run before sending, plus 2 harder messages.
 The part made for Estimate Echo Desk scored 90 of 100. Stamp: LAUREL.
-Day 3 is next.
+Day 3 is next, and it closes the three day log.
 
 ## How it runs
 
